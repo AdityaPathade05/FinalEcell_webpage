@@ -42,7 +42,7 @@ export const TeamMemberCard: React.FC<TeamMemberCardProps> = ({
           <img
             src={member.imageUrl}
             alt={member.name}
-            referrerPolicy="no-referrer"
+            
             className="w-[72px] h-[72px] rounded-xl object-cover border border-white/15 shadow-md"
           />
           <span className="absolute -bottom-1 -right-1 w-3.5 h-3.5 rounded-full bg-amber-400 border-2 border-[#050505]" />

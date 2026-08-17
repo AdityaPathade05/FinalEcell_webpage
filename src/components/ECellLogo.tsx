@@ -1,5 +1,4 @@
 import React from 'react';
-import ecellLogoAsset from '../assets/ecell_circle_only (1).png';
 
 interface ECellLogoProps {
   className?: string;
@@ -17,11 +16,11 @@ export const ECellLogo: React.FC<ECellLogoProps> = ({
       style={{ width: size, height: size }}
     >
       <img
-        src={ecellLogoAsset}
+        src="/assets/ecell_circle_only (1).png"
         alt="E-Cell TAE Official Logo"
-        referrerPolicy="no-referrer"
+        
         onError={(e) => {
-          e.currentTarget.src = ecellLogoAsset;
+          e.currentTarget.src = "/assets/ecell_circle_only (1).png";
         }}
         className="w-full h-full object-contain rounded-full"
       />

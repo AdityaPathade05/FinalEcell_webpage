@@ -56,7 +56,7 @@ export const MemberModal: React.FC<MemberModalProps> = ({
               <img
                 src={member.imageUrl}
                 alt={member.name}
-                referrerPolicy="no-referrer"
+                
                 className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover border-2 border-amber-400/40 shadow-lg shadow-amber-500/20"
               />
               <span className="absolute -bottom-2 -right-2 px-2 py-0.5 rounded-md bg-amber-500 text-black text-[10px] font-extrabold uppercase">

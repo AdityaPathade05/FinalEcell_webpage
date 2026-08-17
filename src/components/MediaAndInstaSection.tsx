@@ -33,36 +33,36 @@ interface CustomVideoData {
   badge: string;
   description: string;
   audioTitle: string;
-  type: 'instagram' | 'custom_video';
+  type: 'instagram' | 'custom video';
 }
 
 const PRESET_VIDEOS: CustomVideoData[] = [
   {
     reelUrl: 'https://www.instagram.com/reel/DbXW0j9ocQw/',
-    embedUrl: '/assets/WhatsApp Video 2026-08-05 at 15.14.14.mp4',
+    embedUrl: '/assets/WhatsApp Video 2026-08-14 at 3.07.31 PM.mp4',
     title: 'Bringing Ideas to Life 🪐',
     badge: 'Foundation Milestone Premiere',
     description: 'Watch the official reel showcasing the inception of The Entrepreneurship Cell at Trinity Academy of Engineering, our roadmap for student innovators, and our journey toward the IIT Bombay National Entrepreneurship Challenge (NEC) 2026.',
     audioTitle: 'Original Audio - E-Cell TAE',
-    type: 'custom_video',
+    type: 'custom video',
   },
   {
     reelUrl: 'https://www.instagram.com/reel/DbXW0j9ocQw/',
     embedUrl: 'https://www.instagram.com/reel/DbXW0j9ocQw/embed/',
     title: 'Official Instagram Stream 🚀',
     badge: 'Instagram Feed Broadcast',
-    description: 'Direct embedded Instagram player connecting to the live @ecell_tae updates and community highlights.',
+    description: 'Direct embedded Instagram player connecting to the live @ecell tae updates and community highlights.',
     audioTitle: 'Original Audio - E-Cell TAE',
     type: 'instagram',
   },
   {
-    reelUrl: 'https://www.instagram.com/ecell_tae/',
-    embedUrl: '/assets/WhatsApp Video 2026-08-05 at 15.14.14.mp4',
+    reelUrl: 'https://www.instagram.com/ecell tae/',
+    embedUrl: '/assets/WhatsApp_Video_2026-08-05_at_15.14.14.mp4',
     title: 'NEC 2026 Road to IIT Bombay 🎙️',
     badge: 'National Challenge Spotlight',
     description: 'A glimpse into the preparations, campus mentorship sessions, and founder bootcamps driving Trinity Academy of Engineering towards the national stage.',
     audioTitle: 'Entrepreneurial Drive • E-Cell Beats',
-    type: 'custom_video',
+    type: 'custom video',
   },
 ];
 
@@ -78,7 +78,7 @@ export const MediaAndInstaSection: React.FC = () => {
   // Direct Click to open Instagram Reel
   const handleVideoCardClick = () => {
     const targetUrl = currentVideo.reelUrl || instaProfileData.externalUrl;
-    window.open(targetUrl, '_blank', 'noopener,noreferrer');
+    window.open(targetUrl, ' blank', 'noopener,noreferrer');
   };
 
   return (
@@ -95,7 +95,7 @@ export const MediaAndInstaSection: React.FC = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="relative rounded-2xl p-0.5 bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 shadow-[0_10px_35px_rgba(225,48,108,0.15)] overflow-hidden"
+          className="relative rounded-2xl p-0.5 bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 shadow-[0 10px 35px rgba(225,48,108,0.15)] overflow-hidden"
         >
           <div className="bg-[#09090f]/95 backdrop-blur-xl rounded-[15px] p-5 sm:p-7 flex flex-col lg:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-5 text-center sm:text-left flex-col sm:flex-row">
@@ -117,7 +117,7 @@ export const MediaAndInstaSection: React.FC = () => {
                     Official Instagram Community
                   </h3>
                   <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-gradient-to-r from-amber-500/20 to-rose-500/20 border border-rose-500/40 text-rose-300">
-                    @ecell_tae
+                    @ecell tae
                   </span>
                   <span className="inline-flex items-center gap-1 text-xs text-amber-400 font-semibold bg-amber-400/10 px-2 py-0.5 rounded-full">
                     <Flame className="w-3.5 h-3.5 text-amber-400" /> NEC 2026
@@ -133,13 +133,13 @@ export const MediaAndInstaSection: React.FC = () => {
             <div className="flex items-center gap-3 flex-wrap justify-center w-full lg:w-auto">
               <a
                 href={instaProfileData.externalUrl}
-                target="_blank"
+                target=" blank"
                 rel="noreferrer"
                 id="btn-open-instagram-hero"
                 className="px-6 py-3 rounded-xl bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 hover:opacity-95 text-white font-bold text-sm flex items-center gap-2 shadow-lg shadow-rose-500/25 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
               >
                 <Instagram className="w-4 h-4" />
-                <span>Visit @ecell_tae</span>
+                <span>Visit @ecell tae</span>
                 <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>
@@ -166,7 +166,7 @@ export const MediaAndInstaSection: React.FC = () => {
         </div>
 
         {/* Profile Card Summary & Direct Hub */}
-        <div className="rounded-3xl border border-white/10 bg-[#08080d]/90 backdrop-blur-2xl shadow-[0_20px_60px_rgba(0,0,0,0.8)] p-6 sm:p-8 space-y-8">
+        <div className="rounded-3xl border border-white/10 bg-[#08080d]/90 backdrop-blur-2xl shadow-[0 20px 60px rgba(0,0,0,0.8)] p-6 sm:p-8 space-y-8">
           <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-8 border-b border-white/10 pb-8">
             {/* Avatar */}
             <div className="relative group flex-shrink-0">
@@ -196,7 +196,7 @@ export const MediaAndInstaSection: React.FC = () => {
                 <div className="flex items-center justify-center sm:justify-end gap-2 flex-wrap">
                   <a
                     href={instaProfileData.externalUrl}
-                    target="_blank"
+                    target=" blank"
                     rel="noreferrer"
                     className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 hover:opacity-95 text-white font-bold text-xs shadow-md transition-all cursor-pointer"
                   >
@@ -215,12 +215,12 @@ export const MediaAndInstaSection: React.FC = () => {
                   <span>📍 Trinity Academy of Engineering, Pune</span>
                   <span>•</span>
                   <a 
-                    href="https://instagram.com/iitbombay_ecell" 
-                    target="_blank" 
+                    href="https://instagram.com/iitbombay ecell" 
+                    target=" blank" 
                     rel="noreferrer"
                     className="text-cyan-400 hover:underline flex items-center gap-1"
                   >
-                    <span>Affiliated with @iitbombay_ecell</span>
+                    <span>Affiliated with @iitbombay ecell</span>
                     <ExternalLink className="w-2.5 h-2.5" />
                   </a>
                 </div>
@@ -265,11 +265,11 @@ export const MediaAndInstaSection: React.FC = () => {
                 <div 
                   id="featured-reel-video-container"
                   onClick={handleVideoCardClick}
-                  className="group relative w-full rounded-2xl overflow-hidden bg-black border border-white/15 shadow-2xl flex items-center justify-center cursor-pointer transition-all hover:border-rose-500/60 hover:shadow-[0_0_35px_rgba(225,48,108,0.3)] aspect-[16/9] min-h-[300px] sm:min-h-[420px] max-h-[560px] max-w-5xl"
+                  className="group relative w-full rounded-2xl overflow-hidden bg-black border border-white/15 shadow-2xl flex items-center justify-center cursor-pointer transition-all hover:border-rose-500/60 hover:shadow-[0 0 35px rgba(225,48,108,0.3)] aspect-[16/9] min-h-[300px] sm:min-h-[420px] max-h-[560px] max-w-5xl"
                   title="Click to open this Reel on Instagram"
                 >
                   {/* Media Rendering: Custom Video Player or Instagram IFrame */}
-                  {currentVideo.type === 'custom_video' && currentVideo.embedUrl ? (
+                  {currentVideo.type === 'custom video' && currentVideo.embedUrl ? (
                     <div className="relative w-full h-full bg-black flex items-center justify-center">
                       <video
                         ref={videoRef}
@@ -386,7 +386,7 @@ export const MediaAndInstaSection: React.FC = () => {
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
                   <a
                     href={currentVideo.reelUrl}
-                    target="_blank"
+                    target=" blank"
                     rel="noreferrer"
                     className="flex-1 py-3 px-6 rounded-xl bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 hover:opacity-95 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-rose-500/25 transition-all cursor-pointer"
                   >

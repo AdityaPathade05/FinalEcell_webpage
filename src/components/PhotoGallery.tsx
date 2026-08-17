@@ -15,7 +15,7 @@ import {
 import { galleryPhotosData, officialGroupPhoto } from '../data/ecellData';
 import { GalleryPhoto } from '../types';
 
-const FALLBACK_EVENT_IMAGE = 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=1200';
+const FALLBACK_EVENT_IMAGE = '/assets/Full Team.jpeg';
 
 export const PhotoGallery: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -154,7 +154,7 @@ export const PhotoGallery: React.FC = () => {
               <img
                 src={officialGroupPhoto.url}
                 alt={officialGroupPhoto.title}
-                referrerPolicy="no-referrer"
+                
                 onError={(e) => {
                   e.currentTarget.src = FALLBACK_EVENT_IMAGE;
                 }}
@@ -245,7 +245,7 @@ export const PhotoGallery: React.FC = () => {
                 <img
                   src={photo.imageUrl}
                   alt={photo.title}
-                  referrerPolicy="no-referrer"
+                  
                   onError={(e) => {
                     e.currentTarget.src = FALLBACK_EVENT_IMAGE;
                   }}
@@ -353,7 +353,7 @@ export const PhotoGallery: React.FC = () => {
                 <img
                   src={activePhoto.imageUrl}
                   alt={activePhoto.title}
-                  referrerPolicy="no-referrer"
+                  
                   onError={(e) => {
                     e.currentTarget.src = FALLBACK_EVENT_IMAGE;
                   }}

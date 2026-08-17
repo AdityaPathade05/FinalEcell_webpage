@@ -72,7 +72,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
       {/* Atmospheric Vignette and Deep Dark Overlays */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#050505] via-[#050505]/75 to-[#050505] pointer-events-none -z-10" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(245,158,11,0.08),_transparent_60%)] pointer-events-none -z-10" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse at top, rgba(245,158,11,0.08), transparent 60%)] pointer-events-none -z-10" />
 
       {/* Dynamic Ambient Background Glows */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-amber-500/10 rounded-full blur-[140px] pointer-events-none -z-10" />
@@ -150,7 +150,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               Faculty Advisor & Co-ordinator
             </h3>
 
-            <div className="relative rounded-3xl border border-amber-500/30 bg-gradient-to-r from-[#0d0905]/95 via-[#08080d]/95 to-[#050508]/95 p-6 sm:p-8 backdrop-blur-2xl shadow-[0_15px_40px_rgba(245,158,11,0.1)] overflow-hidden">
+            <div className="relative rounded-3xl border border-amber-500/30 bg-gradient-to-r from-[#0d0905]/95 via-[#08080d]/95 to-[#050508]/95 p-6 sm:p-8 backdrop-blur-2xl shadow-[0 15px 40px rgba(245,158,11,0.1)] overflow-hidden">
               <div className="absolute top-0 right-0 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl pointer-events-none" />
 
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
@@ -160,7 +160,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                     <img
                       src="/assets/Gulnaz.jpeg"
                       alt="Prof. Gulnaz Thakur"
-                      referrerPolicy="no-referrer"
+                      
                       className="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl object-cover border-2 border-amber-400/60 shadow-xl"
                     />
                     <span className="absolute -bottom-2 -right-2 px-2.5 py-0.5 rounded-lg bg-amber-500 text-black font-extrabold text-[10px] uppercase tracking-wider shadow-md">
@@ -244,7 +244,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               President & IIT Bombay Campus Ambassador
             </h3>
 
-            <div className="relative rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-[#060a0f]/95 via-[#08080d]/95 to-[#050508]/95 p-6 sm:p-8 backdrop-blur-2xl shadow-[0_15px_40px_rgba(6,182,212,0.1)] overflow-hidden">
+            <div className="relative rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-[#060a0f]/95 via-[#08080d]/95 to-[#050508]/95 p-6 sm:p-8 backdrop-blur-2xl shadow-[0 15px 40px rgba(6,182,212,0.1)] overflow-hidden">
               <div className="absolute top-0 right-0 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none" />
 
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
@@ -254,7 +254,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                     <img
                       src="/assets/Nisha Nale.jpeg"
                       alt="Nisha Nale"
-                      referrerPolicy="no-referrer"
+                      
                       className="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl object-cover border-2 border-cyan-400/60 shadow-xl"
                     />
                     <span className="absolute -bottom-2 -right-2 px-2.5 py-0.5 rounded-lg bg-cyan-500 text-black font-extrabold text-[10px] uppercase tracking-wider shadow-md">

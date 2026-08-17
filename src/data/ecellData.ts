@@ -1,9 +1,9 @@
-import { 
-  TeamMember, 
-  Milestone, 
-  Initiative, 
-  Speaker, 
-  StatItem, 
+import {
+  TeamMember,
+  Milestone,
+  Initiative,
+  Speaker,
+  StatItem,
   GalleryPhoto,
   ReelItem,
   InstaPost,
@@ -12,7 +12,7 @@ import {
 } from '../types';
 
 export const officialGroupPhoto = {
-  url: '/assets/Full Team.jpeg',
+  url: '/assets/Full_Team.jpeg',
   title: 'Official E-Cell TAE Founding Assembly & Faculty Coordinators',
   caption: 'Growing an Entrepreneurial Culture, One Milestone at a Time — Trinity Academy of Engineering, Pune (IT & Innovation Lab)',
   date: 'August 2026',
@@ -71,7 +71,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['President', 'IIT Bombay CA', 'Executive Leadership'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'nisha.nale@tae.edu.in',
     },
     achievements: [
@@ -90,7 +90,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['Vice President', 'Strategy & Execution', 'Core Leadership'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'kanak.gupta@tae.edu.in',
     },
     achievements: [
@@ -109,7 +109,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['Secretary', 'Executive Governance', 'Institutional Liaison'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'vedant.dandge@tae.edu.in',
     },
     achievements: [
@@ -130,7 +130,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['HR Head', 'Marketing Head', 'Talent Acquisition'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'zainab.ecell@tae.edu.in',
     },
     achievements: [
@@ -149,7 +149,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['Treasurer', 'Finance Lead', 'Fiscal Governance'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'kavery.math@tae.edu.in',
     },
     achievements: [
@@ -168,7 +168,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['Research Head', 'Innovation', 'Startup Incubation'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'premraj.sarde@tae.edu.in',
     },
     achievements: [
@@ -225,7 +225,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['PR Head', 'Public Relations', 'Campus Outreach'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'samarth.gavali@tae.edu.in',
     },
     achievements: [
@@ -244,7 +244,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['PR Head', 'Media Relations', 'Publicity'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'abhay.ambhore@tae.edu.in',
     },
     achievements: [
@@ -263,7 +263,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['Events Head', 'Event Management', 'Operations'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'chinmayi.bhise@tae.edu.in',
     },
     achievements: [
@@ -282,7 +282,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['Design Head', 'Brand Media', 'Creative Direction'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'abhiraj.navarkar@tae.edu.in',
     },
     achievements: [
@@ -296,12 +296,12 @@ export const teamMembersData: TeamMember[] = [
     role: 'Content and Social Media Head',
     department: 'heads',
     departmentLabel: 'Content & Social Media Head',
-    bio: 'Managing digital channels, official @ecell_tae Instagram & LinkedIn strategy, copywriting, and digital audience growth.',
+    bio: 'Managing digital channels, official @ecell tae Instagram & LinkedIn strategy, copywriting, and digital audience growth.',
     imageUrl: '/assets/Aniket.jpeg',
     tags: ['Content Head', 'Social Media', 'Digital Strategy'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'aniket.sontakke@tae.edu.in',
     },
     achievements: [
@@ -320,7 +320,7 @@ export const teamMembersData: TeamMember[] = [
     tags: ['Sponsorship Head', 'Corporate Relations', 'Fundraising'],
     socials: {
       linkedin: 'https://linkedin.com',
-      instagram: 'https://instagram.com/ecell_tae',
+      instagram: 'https://instagram.com/ecell tae',
       email: 'prathamesh.koli@tae.edu.in',
     },
     achievements: [
@@ -433,13 +433,13 @@ export const milestonesData: Milestone[] = [
     dates: '31 JULY 2026',
     title: 'Reel Shoot, Instagram Page & Event Planning',
     category: 'Brand & Community',
-    badge: '@ecell_tae Launch',
+    badge: '@ecell tae Launch',
     objective: [
       'Strengthen E-Cell\'s digital footprint and social presence',
       'Finalize the format and speaker itinerary for upcoming events',
     ],
     description:
-      'Additional promotional reels were recorded, and the official Instagram page (@ecell_tae) was curated for regular updates. The team structured upcoming robotics, cybersecurity, and startup workshop itineraries.',
+      'Additional promotional reels were recorded, and the official Instagram page (@ecell tae) was curated for regular updates. The team structured upcoming robotics, cybersecurity, and startup workshop itineraries.',
     outcome: [
       'Official social media presence established with growing following',
       'High-quality promotional video content published',
@@ -620,7 +620,7 @@ export const speakersData: Speaker[] = [
 export const galleryPhotosData: GalleryPhoto[] = [
   {
     id: 'photo-group-core',
-    title: 'Founding Core Team & Faculty Assembly',
+    title: 'Fouding Core Team & Faculty Assembly',
     subtitle: 'Official E-Cell TAE Core Assembly',
     category: 'core-team',
     categoryLabel: 'Core Assembly',
@@ -666,15 +666,15 @@ export const galleryPhotosData: GalleryPhoto[] = [
 ];
 
 export const instaProfileData = {
-  handle: 'ecell_tae',
+  handle: 'ecell tae',
   displayName: 'E-Cell | Trinity Academy Of engineering.',
   tagline: 'Official Entrepreneurship Cell of TAE Pune 🚀',
-  bio: 'Bringing Ideas to life 🪐\n• Official Home to E-cell TAE.\n• Participants NEC 2026 🏁.\n@iitbombay_ecell\nTrinity Academy Of engineering, Pune',
+  bio: 'Bringing Ideas to life 🪐\n• Official Home to E-cell TAE.\n• Participants NEC 2026 🏁.\n@iitbombay ecell\nTrinity Academy Of engineering, Pune',
   followersCount: '213',
   followingCount: '13',
   postsCount: '11',
-  profilePicUrl: '/assets/ecell_circle_only.png',
-  externalUrl: 'https://instagram.com/ecell_tae',
+  profilePicUrl: '/assets/Kanak.jpeg',
+  externalUrl: 'https://instagram.com/ecell tae',
   verified: false,
   mutualFollowers: {
     avatars: [
@@ -682,7 +682,7 @@ export const instaProfileData = {
       '/images/team-member-1.jpeg',
       '/images/team-member-2.jpeg',
     ],
-    text: 'Followed by aditi_bhogade, rutujaaamore and 60 more',
+    text: 'Followed by aditi bhogade, rutujaaamore and 60 more',
   },
 };
 
@@ -772,24 +772,24 @@ export const targetReelData = {
   embedUrl: 'https://www.instagram.com/reel/DbXW0j9ocQw/embed',
   title: 'Official E-Cell TAE Featured Reel',
   caption: 'Bringing Ideas to Life 🪐 • Trinity Academy of Engineering, Pune. Official participants in IIT Bombay NEC 2026 🏁',
-  handle: 'ecell_tae',
+  handle: 'ecell tae',
   likes: 213,
   views: '2.4K',
   comments: 18,
-  audioTitle: 'Original Audio - @ecell_tae',
+  audioTitle: 'Original Audio - @ecell tae',
 };
 
 export const reelsData: ReelItem[] = [
   {
     id: 'reel-featured',
     title: 'Official E-Cell TAE Reel',
-    caption: 'Bringing Ideas to life 🪐 • Official Home to E-cell TAE. Participants NEC 2026 🏁 with @iitbombay_ecell',
+    caption: 'Bringing Ideas to life 🪐 • Official Home to E-cell TAE. Participants NEC 2026 🏁 with @iitbombay ecell',
     duration: '0:45',
     thumbnailUrl: 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=600',
     likes: 213,
     comments: 18,
     views: '2.4K',
-    audioTitle: 'Original Audio - @ecell_tae',
+    audioTitle: 'Original Audio - @ecell tae',
     tags: ['ECellTAE', 'StartupPune', 'IITBombayNEC', 'BringingIdeasToLife'],
     category: 'highlight',
     date: 'August 2026',
@@ -807,7 +807,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'August 2026',
     type: 'image',
     tags: ['#TrinityAcademyOfEngineering', '#PuneStartups', '#ECellTAE'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
     pinned: true,
     bannerSegment: 'left',
     bannerTitle: 'Trinity Academy of Engineering',
@@ -821,7 +821,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'August 2026',
     type: 'image',
     tags: ['#ECellTAE', '#Innovation', '#IITBombayNEC'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
     pinned: true,
     bannerSegment: 'center',
     bannerTitle: 'E-CELL TAE',
@@ -829,13 +829,13 @@ export const instaPostsData: InstaPost[] = [
   {
     id: 'post-pin-3',
     imageUrl: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800',
-    caption: 'Official E-Cell TAE Launch Banner [3/3] 🪐 Bringing Ideas to Life! Official Home to E-cell TAE. Participants NEC 2026 🏁 with @iitbombay_ecell #ECellTAE #NationalEntrepreneurs',
+    caption: 'Official E-Cell TAE Launch Banner [3/3] 🪐 Bringing Ideas to Life! Official Home to E-cell TAE. Participants NEC 2026 🏁 with @iitbombay ecell #ECellTAE #NationalEntrepreneurs',
     likes: 67,
     comments: 11,
     date: 'August 2026',
     type: 'image',
     tags: ['#BringingIdeasToLife', '#ECellTAE', '#IITBombay'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
     pinned: true,
     bannerSegment: 'right',
     bannerTitle: 'Rocket & Insignia',
@@ -849,7 +849,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'August 2026',
     type: 'reel',
     tags: ['#FounderJourney', '#NEC2026', '#Ecosystem'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
   {
     id: 'post-5',
@@ -860,7 +860,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'August 4, 2026',
     type: 'carousel',
     tags: ['#ECellTAE', '#FoundingCohort', '#PuneStartups'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
   {
     id: 'post-6',
@@ -871,7 +871,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'July 15, 2026',
     type: 'image',
     tags: ['#Ambassador', '#Leadership', '#TAEPune'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
   {
     id: 'post-7',
@@ -882,7 +882,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'August 3, 2026',
     type: 'image',
     tags: ['#NEC', '#NationalChallenge', '#Milestones'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
   {
     id: 'post-8',
@@ -893,7 +893,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'July 28, 2026',
     type: 'carousel',
     tags: ['#Eureka2026', '#StartupCompetition', '#Incubation'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
   {
     id: 'post-9',
@@ -904,7 +904,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'July 22, 2026',
     type: 'image',
     tags: ['#Mentorship', '#FacultyLeader', '#TAECell'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
   {
     id: 'post-10',
@@ -915,7 +915,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'July 30, 2026',
     type: 'reel',
     tags: ['#CampusBuzz', '#ContentCreation', '#StudentLife'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
   {
     id: 'post-11',
@@ -926,7 +926,7 @@ export const instaPostsData: InstaPost[] = [
     date: 'July 18, 2026',
     type: 'carousel',
     tags: ['#Ideation', '#UnicornsInTheMaking', '#Workshop'],
-    instagramUrl: 'https://instagram.com/ecell_tae',
+    instagramUrl: 'https://instagram.com/ecell tae',
   },
 ];
 
