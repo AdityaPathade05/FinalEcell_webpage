@@ -11,13 +11,22 @@ import {
   useTransform,
 } from "motion/react";
 
+export interface FloatingDockItem {
+  title: string;
+  icon: React.ReactNode;
+  href: string;
+  onClick?: () => void;
+  highlight?: boolean;
+  className?: string;
+}
+
 export const FloatingDock = ({
   items,
   desktopClassName,
   mobileClassName,
   orientation = "vertical",
 }: {
-  items: { title: string; icon: React.ReactNode; href: string; onClick?: () => void }[];
+  items: FloatingDockItem[];
   desktopClassName?: string;
   mobileClassName?: string;
   orientation?: "horizontal" | "vertical";
@@ -34,7 +43,7 @@ const FloatingDockMobile = ({
   items,
   className,
 }: {
-  items: { title: string; icon: React.ReactNode; href: string; onClick?: () => void }[];
+  items: FloatingDockItem[];
   className?: string;
 }) => {
   const [open, setOpen] = useState(false);
@@ -65,6 +74,8 @@ const FloatingDockMobile = ({
               >
                 <a
                   href={item.href}
+                  target={item.href.startsWith("http") ? "_blank" : undefined}
+                  rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
                   onClick={(e) => {
                     if (item.onClick) {
                       e.preventDefault();
@@ -72,7 +83,13 @@ const FloatingDockMobile = ({
                     }
                     setOpen(false);
                   }}
-                  className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/5 border border-white/10 hover:bg-amber-500/20 hover:border-amber-500/40 text-slate-300 hover:text-amber-300 transition-colors"
+                  className={cn(
+                    "flex h-10 w-10 items-center justify-center rounded-xl transition-all",
+                    item.highlight
+                      ? "dock-ignite-item text-amber-300"
+                      : "bg-white/5 border border-white/10 hover:bg-amber-500/20 hover:border-amber-500/40 text-slate-300 hover:text-amber-300",
+                    item.className
+                  )}
                   title={item.title}
                 >
                   <div className="h-5 w-5 flex items-center justify-center">{item.icon}</div>
@@ -98,7 +115,7 @@ const FloatingDockDesktop = ({
   className,
   orientation = "vertical",
 }: {
-  items: { title: string; icon: React.ReactNode; href: string; onClick?: () => void }[];
+  items: FloatingDockItem[];
   className?: string;
   orientation?: "horizontal" | "vertical";
 }) => {
@@ -124,6 +141,8 @@ const FloatingDockDesktop = ({
           href={item.href}
           onClick={item.onClick}
           isVertical={isVertical}
+          highlight={item.highlight}
+          className={item.className}
         />
       ))}
     </motion.div>
@@ -137,6 +156,8 @@ function IconContainer({
   href,
   onClick,
   isVertical,
+  highlight,
+  className,
 }: {
   mousePos: MotionValue;
   title: string;
@@ -144,6 +165,8 @@ function IconContainer({
   href: string;
   onClick?: () => void;
   isVertical: boolean;
+  highlight?: boolean;
+  className?: string;
   key?: React.Key;
 }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -187,6 +210,8 @@ function IconContainer({
   return (
     <a
       href={href}
+      target={href.startsWith("http") ? "_blank" : undefined}
+      rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
       onClick={(e) => {
         if (onClick) {
           e.preventDefault();
@@ -200,7 +225,13 @@ function IconContainer({
         style={{ width, height }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
-        className="relative flex aspect-square items-center justify-center rounded-xl bg-white/[0.06] border border-white/10 hover:border-amber-400/50 hover:bg-amber-500/15 text-slate-300 hover:text-amber-300 transition-colors shadow-sm"
+        className={cn(
+          "relative flex aspect-square items-center justify-center rounded-xl transition-all shadow-sm",
+          highlight
+            ? "dock-ignite-item text-amber-300"
+            : "bg-white/[0.06] border border-white/10 hover:border-amber-400/50 hover:bg-amber-500/15 text-slate-300 hover:text-amber-300",
+          className
+        )}
       >
         <AnimatePresence>
           {hovered && (
@@ -209,7 +240,10 @@ function IconContainer({
               animate={{ opacity: 1, x: isVertical ? 12 : "-50%", y: isVertical ? "-50%" : -12 }}
               exit={{ opacity: 0, x: isVertical ? 6 : "-50%", y: isVertical ? "-50%" : -10 }}
               className={cn(
-                "absolute z-50 whitespace-nowrap rounded-lg border border-amber-500/30 bg-[#0c0c14] px-2.5 py-1 text-[11px] font-semibold text-amber-200 shadow-xl shadow-black/80 pointer-events-none",
+                "absolute z-50 whitespace-nowrap rounded-lg px-2.5 py-1 text-[11px] font-semibold shadow-xl shadow-black/80 pointer-events-none",
+                highlight
+                  ? "border border-amber-400/60 bg-gradient-to-r from-[#170e0a] to-[#24130d] text-amber-200 shadow-amber-500/20"
+                  : "border border-amber-500/30 bg-[#0c0c14] text-amber-200",
                 isVertical
                   ? "left-full top-1/2"
                   : "bottom-full left-1/2"

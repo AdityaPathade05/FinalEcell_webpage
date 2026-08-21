@@ -13,19 +13,18 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setThemeState] = useState<Theme>(() => {
     if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('ecell_theme') as Theme | null;
+      const saved = (localStorage.getItem('theme') || localStorage.getItem('ecell_theme')) as Theme | null;
       if (saved === 'light' || saved === 'dark') {
         return saved;
       }
-      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-        return 'light';
-      }
     }
+    // Default to dark mode as requested
     return 'dark';
   });
 
   useEffect(() => {
     const root = document.documentElement;
+    root.dataset.theme = theme;
     if (theme === 'dark') {
       root.classList.add('dark');
       root.classList.remove('light');
@@ -33,6 +32,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       root.classList.add('light');
       root.classList.remove('dark');
     }
+    localStorage.setItem('theme', theme);
     localStorage.setItem('ecell_theme', theme);
   }, [theme]);
 

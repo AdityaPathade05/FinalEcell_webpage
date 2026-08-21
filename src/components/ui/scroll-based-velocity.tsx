@@ -9,7 +9,7 @@ import {
   useTransform,
   useVelocity,
 } from "motion/react";
-import { cn } from "@/lib/utils";
+import { cn } from "../../lib/utils";
 
 interface VelocityScrollProps {
   text: string;

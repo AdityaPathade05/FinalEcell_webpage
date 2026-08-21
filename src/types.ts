@@ -12,6 +12,7 @@ export interface TeamMember {
   id: string;
   name: string;
   role: string;
+  roles?: string[];
   department: Department;
   departmentLabel: string;
   bio?: string;

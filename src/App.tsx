@@ -33,10 +33,10 @@ export default function App() {
     <ThemeProvider>
       <div 
         id="app-root" 
-        className="min-h-screen bg-[#050505] text-slate-100 selection:bg-amber-500/30 selection:text-amber-200 relative overflow-x-hidden"
+        className="min-h-screen bg-[#050505] dark:bg-[#050505] light:bg-[#f7f7f4] text-slate-100 dark:text-slate-100 light:text-slate-900 selection:bg-amber-500/30 selection:text-amber-200 relative overflow-x-hidden"
       >
         {/* Global Globe Background */}
-        <div className="fixed inset-0 flex items-center justify-center opacity-30 pointer-events-none z-0 overflow-hidden mix-blend-screen">
+        <div className="fixed inset-0 flex items-center justify-center opacity-30 dark:opacity-30 light:opacity-15 pointer-events-none z-0 overflow-hidden mix-blend-screen dark:mix-blend-screen light:mix-blend-multiply">
           <GlobePulse className="w-[150vw] sm:w-[100vw] lg:w-[80vw] max-w-[1200px] pointer-events-auto" speed={0.001} />
         </div>
 

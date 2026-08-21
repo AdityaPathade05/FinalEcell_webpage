@@ -11,10 +11,13 @@ import {
   Send,
   Film,
   Instagram,
-  Flag
+  Flag,
+  Flame,
+  ArrowUpRight
 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { ECellLogo } from './ECellLogo';
+import { ThemeToggle } from './ThemeToggle';
 
 interface NavbarProps {
   onOpenJoinModal: () => void;
@@ -151,8 +154,43 @@ export const Navbar: React.FC<NavbarProps> = ({
           })}
         </nav>
 
-        {/* Right Actions: Mobile Menu Trigger */}
-        <div className="flex items-center gap-2.5">
+        {/* Right Actions: Theme Toggle + Ignite Button + Mobile Menu Trigger */}
+        <div className="flex items-center gap-2 sm:gap-3">
+          {/* Dark / Light Mode Toggle Button (Desktop & Tablet) */}
+          <ThemeToggle id="navbar-theme-toggle-desktop" className="hidden sm:inline-flex" />
+
+          {/* "Ignite your Startup" Button (Desktop / Tablet) */}
+          <a
+            href="https://ecell-tae.netlify.app/#/"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="navbar-ignite-startup-btn"
+            className="ignite-btn group hidden sm:inline-flex"
+            title="Ignite your Startup — E-Cell TAE"
+          >
+            {/* Rotating fiery laser border */}
+            <span className="ignite-border-glow" aria-hidden="true" />
+            
+            <span className="ignite-btn-surface">
+              {/* Sweeping gloss shine */}
+              <span className="ignite-shine" aria-hidden="true" />
+              
+              {/* Pulsing Flame Icon */}
+              <Flame className="w-4 h-4 ignite-flame-icon" />
+              
+              {/* Button Text */}
+              <span className="bg-gradient-to-r from-white via-amber-100 to-amber-300 bg-clip-text text-transparent font-bold">
+                Ignite your Startup
+              </span>
+
+              {/* Arrow Up Right */}
+              <ArrowUpRight className="w-3.5 h-3.5 text-amber-400/90 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
+            </span>
+          </a>
+
+          {/* Theme Toggle for Mobile Header */}
+          <ThemeToggle id="navbar-theme-toggle-mobile-header" className="sm:hidden" />
+
           {/* Mobile Menu Trigger */}
           <button
             id="mobile-menu-trigger-btn"
@@ -176,7 +214,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="md:hidden border-b border-white/10 dark:border-white/10 light:border-slate-200 bg-[#070709]/95 dark:bg-[#070709]/95 light:bg-white/95 backdrop-blur-xl px-4 pt-3 pb-6 space-y-2"
           >
             <div className="flex items-center justify-between pb-3 border-b border-white/5 dark:border-white/5 light:border-slate-200 text-xs text-slate-400">
-              <span>Navigation Menu</span>
+              <div className="flex items-center gap-2">
+                <span className="dark:text-slate-400 light:text-slate-600">Theme:</span>
+                <ThemeToggle id="mobile-drawer-theme-toggle" showLabel />
+              </div>
               <button
                 onClick={onToggleGravity}
                 className="flex items-center gap-1.5 px-2 py-1 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 text-[11px]"
@@ -206,14 +247,34 @@ export const Navbar: React.FC<NavbarProps> = ({
               );
             })}
 
-            <div className="pt-2">
+            <div className="pt-2 space-y-2">
+              {/* Ignite your Startup Button (Mobile) */}
+              <a
+                href="https://ecell-tae.netlify.app/#/"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="mobile-ignite-startup-btn"
+                onClick={() => setMobileMenuOpen(false)}
+                className="ignite-btn group w-full flex justify-center py-0.5"
+              >
+                <span className="ignite-border-glow" aria-hidden="true" />
+                <span className="ignite-btn-surface justify-center py-2.5 w-full">
+                  <span className="ignite-shine" aria-hidden="true" />
+                  <Flame className="w-4 h-4 ignite-flame-icon" />
+                  <span className="bg-gradient-to-r from-white via-amber-100 to-amber-300 bg-clip-text text-transparent font-bold">
+                    Ignite your Startup
+                  </span>
+                  <ArrowUpRight className="w-4 h-4 text-amber-400" />
+                </span>
+              </a>
+
               <button
                 id="mobile-join-button"
                 onClick={() => {
                   setMobileMenuOpen(false);
                   onOpenJoinModal();
                 }}
-                className="w-full flex items-center justify-center gap-2 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 to-amber-400 text-black shadow-lg shadow-amber-500/25"
+                className="w-full flex items-center justify-center gap-2 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 to-amber-400 text-black shadow-lg shadow-amber-500/25 cursor-pointer"
               >
                 <span>Join E-Cell TAE Community</span>
                 <Rocket className="w-4 h-4" />
