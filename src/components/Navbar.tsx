@@ -8,12 +8,11 @@ import {
   Compass, 
   Users, 
   Milestone as MilestoneIcon, 
-  Send,
-  Film,
-  Instagram,
+  Send, 
+  Film, 
+  Instagram, 
   Flag,
-  Flame,
-  ArrowUpRight
+  BookOpen 
 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { ECellLogo } from './ECellLogo';
@@ -39,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
 
-      const sections = ['about', 'gallery', 'team', 'media-hub', 'speakers', 'contact'];
+      const sections = ['about', 'milestones', 'gallery', 'team', 'media-hub', 'blogs', 'speakers', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -65,6 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { name: 'Gallery', href: '#gallery', id: 'gallery', icon: Sparkles },
     { name: 'Team', href: '#team', id: 'team', icon: Users },
     { name: 'Reels & Media', href: '#media-hub', id: 'media-hub', icon: Film },
+    { name: 'Blogs', href: '#blogs', id: 'blogs', icon: BookOpen },
     { name: 'Mentors', href: '#speakers', id: 'speakers', icon: Sparkles },
     { name: 'Contact', href: '#contact', id: 'contact', icon: Send },
   ];
@@ -154,39 +154,10 @@ export const Navbar: React.FC<NavbarProps> = ({
           })}
         </nav>
 
-        {/* Right Actions: Theme Toggle + Ignite Button + Mobile Menu Trigger */}
+        {/* Right Actions: Theme Toggle + Mobile Menu Trigger */}
         <div className="flex items-center gap-2 sm:gap-3">
           {/* Dark / Light Mode Toggle Button (Desktop & Tablet) */}
           <ThemeToggle id="navbar-theme-toggle-desktop" className="hidden sm:inline-flex" />
-
-          {/* "Ignite your Startup" Button (Desktop / Tablet) */}
-          <a
-            href="https://ecell-tae.netlify.app/#/"
-            target="_blank"
-            rel="noopener noreferrer"
-            id="navbar-ignite-startup-btn"
-            className="ignite-btn group hidden sm:inline-flex"
-            title="Ignite your Startup — E-Cell TAE"
-          >
-            {/* Rotating fiery laser border */}
-            <span className="ignite-border-glow" aria-hidden="true" />
-            
-            <span className="ignite-btn-surface">
-              {/* Sweeping gloss shine */}
-              <span className="ignite-shine" aria-hidden="true" />
-              
-              {/* Pulsing Flame Icon */}
-              <Flame className="w-4 h-4 ignite-flame-icon" />
-              
-              {/* Button Text */}
-              <span className="bg-gradient-to-r from-white via-amber-100 to-amber-300 bg-clip-text text-transparent font-bold">
-                Ignite your Startup
-              </span>
-
-              {/* Arrow Up Right */}
-              <ArrowUpRight className="w-3.5 h-3.5 text-amber-400/90 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
-            </span>
-          </a>
 
           {/* Theme Toggle for Mobile Header */}
           <ThemeToggle id="navbar-theme-toggle-mobile-header" className="sm:hidden" />
@@ -247,26 +218,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               );
             })}
 
-            <div className="pt-2 space-y-2">
-              {/* Ignite your Startup Button (Mobile) */}
-              <a
-                href="https://ecell-tae.netlify.app/#/"
-                target="_blank"
-                rel="noopener noreferrer"
-                id="mobile-ignite-startup-btn"
-                onClick={() => setMobileMenuOpen(false)}
-                className="ignite-btn group w-full flex justify-center py-0.5"
-              >
-                <span className="ignite-border-glow" aria-hidden="true" />
-                <span className="ignite-btn-surface justify-center py-2.5 w-full">
-                  <span className="ignite-shine" aria-hidden="true" />
-                  <Flame className="w-4 h-4 ignite-flame-icon" />
-                  <span className="bg-gradient-to-r from-white via-amber-100 to-amber-300 bg-clip-text text-transparent font-bold">
-                    Ignite your Startup
-                  </span>
-                  <ArrowUpRight className="w-4 h-4 text-amber-400" />
-                </span>
-              </a>
+            <div className="pt-2">
 
               <button
                 id="mobile-join-button"

@@ -189,15 +189,67 @@ export const Footer: React.FC = () => {
                   designed the digital experience for <strong>E-Cell TAE</strong>.
                 </p>
 
-                {/* ── Developer cards ── */}
-                <div className="cred-cards-row">
+                {/* ── Technical Guide Section ── */}
+                <div className="cred-section-group">
+                  <span className="cred-sublabel">TECHNICAL GUIDE</span>
+                  
+                  <div className="cred-guide-wrapper">
+                    <div
+                      className="cred-card cred-card-guide"
+                      onMouseMove={e => {
+                        const rect = e.currentTarget.getBoundingClientRect();
+                        const mx = ((e.clientX - rect.left) / rect.width - 0.5) * 4;
+                        const my = ((e.clientY - rect.top) / rect.height - 0.5) * 4;
+                        e.currentTarget.style.setProperty('--mx', `${mx.toFixed(1)}px`);
+                        e.currentTarget.style.setProperty('--my', `${my.toFixed(1)}px`);
+                      }}
+                      onMouseLeave={e => {
+                        e.currentTarget.style.setProperty('--mx', '0px');
+                        e.currentTarget.style.setProperty('--my', '0px');
+                      }}
+                    >
+                      {/* Avatar */}
+                      <div className="cred-avatar cred-avatar-guide">
+                        <img
+                          src="/assets/Gulnaz.jpeg"
+                          alt="Prof. Gulnaz Thakur"
+                          style={{ objectPosition: 'center 20%' }}
+                          onError={e => {
+                            const el = e.currentTarget as HTMLImageElement;
+                            el.style.display = 'none';
+                            const fb = el.nextElementSibling as HTMLElement;
+                            if (fb) fb.style.display = 'flex';
+                          }}
+                        />
+                        <span className="cred-avatar-fallback" style={{ display: 'none' }}>
+                          GT
+                        </span>
+                      </div>
+                      {/* Name + Role */}
+                      <div className="cred-card-text">
+                        <span className="cred-name cred-name-guide">Prof. Gulnaz Thakur</span>
+                        <span className="cred-role cred-role-guide">Technical Guide</span>
+                      </div>
 
-                  {/* Developer cards */}
-                  {[
-                    { name: 'Aditya Pathade', role: 'Technical Team',  img: '/assets/Aditya.jpeg', pos: 'center 65%' },
-                    { name: 'Ankur Jagtap',   role: 'Technical Team',  img: '/assets/Ankur.jpeg',  pos: 'center 20%' },
-                    { name: 'Yash Kharche',   role: 'Technical Team',  img: '/assets/Yash.jpeg',   pos: 'center 45%' },
-                  ].map(({ name, role, img, pos }) => (
+                      {/* Guide Badge */}
+                      <span className="cred-guide-badge" title="Faculty Technical Guide">
+                        Faculty Guide
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* ── Technical Team Section ── */}
+                <div className="cred-section-group">
+                  <span className="cred-sublabel">TECHNICAL TEAM</span>
+
+                  {/* ── Developer cards ── */}
+                  <div className="cred-cards-row">
+                    {[
+                      { name: 'Aditya Pathade', role: 'Technical Team',  img: '/assets/Aditya.jpeg', pos: 'center 65%' },
+                      { name: 'Ankur Jagtap',   role: 'Technical Team',  img: '/assets/Ankur.jpeg',  pos: 'center 20%' },
+                      { name: 'Yash Kharche',   role: 'Technical Team',  img: '/assets/Yash.jpeg',   pos: 'center 45%' },
+                    ].map(({ name, role, img, pos }) => (
                     <div
                       key={name}
                       className="cred-card"
@@ -400,8 +452,8 @@ export const Footer: React.FC = () => {
                       )}
                     </div>
                   ))}
-
-                </div>{/* end cred-cards-row */}
+                  </div>{/* end cred-cards-row */}
+                </div>{/* end cred-section-group */}
               </div>{/* end cred-text-block */}
             </div>{/* end cred-top-row */}
 

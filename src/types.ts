@@ -146,3 +146,31 @@ export interface MediaAsset {
   downloadUrl: string;
 }
 
+export type BlogCategory = 
+  | 'All'
+  | 'Startup Insights'
+  | 'IIT Bombay NEC'
+  | 'Workshops & Events'
+  | 'Student Founders'
+  | 'Innovation & Tech';
+
+export interface BlogPost {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  content: string[]; // List of rich formatted paragraph sections
+  author: {
+    name: string;
+    role: string;
+    avatarUrl?: string;
+  };
+  coverImage: string;
+  publishedAt: string;
+  readTime: string;
+  category: 'Startup Insights' | 'IIT Bombay NEC' | 'Workshops & Events' | 'Student Founders' | 'Innovation & Tech';
+  tags: string[];
+  featured?: boolean;
+  pdfUrl?: string;
+}
+

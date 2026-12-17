@@ -7,6 +7,7 @@ import { MilestonesSection } from './components/MilestonesSection';
 import { PhotoGallery } from './components/PhotoGallery';
 import { FloatingTeamSection } from './components/FloatingTeamSection';
 import { MediaAndInstaSection } from './components/MediaAndInstaSection';
+import { BlogsSection } from './components/BlogsSection';
 import { SpeakersCarousel } from './components/SpeakersCarousel';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
@@ -86,6 +87,9 @@ export default function App() {
 
           {/* Official Reels, Media Assets & Instagram Page Hub */}
           <MediaAndInstaSection />
+
+          {/* E-Cell Chronicles & Articles Knowledge Hub */}
+          <BlogsSection />
 
           {/* Inspirational Speakers & Mentors Carousel */}
           <SpeakersCarousel />

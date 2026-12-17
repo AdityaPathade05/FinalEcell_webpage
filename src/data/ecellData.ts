@@ -587,17 +587,6 @@ export const initiativesData: Initiative[] = [
 
 export const speakersData: Speaker[] = [
   {
-    id: 'dr-rupesh-patil',
-    name: 'Principal Dr. Rupesh J Patil',
-    designation: 'Principal & Chief Patron',
-    company: 'Trinity Academy of Engineering, Pune',
-    avatarUrl: '/assets/principle.jpg',
-    quote:
-      'At Trinity Academy of Engineering, we don\'t just educate engineers; we cultivate innovators, job creators, and startup founders who solve real industrial and societal challenges.',
-    topic: 'Institutional Leadership & Innovation Patronage',
-    tags: ['Chief Patron', 'Principal', 'TAE Leadership', 'Academic Mentor'],
-  },
-  {
     id: 'dr-pratima-patil',
     name: 'Dr. Pratima R Patil',
     designation: 'Mentor & HOD',
@@ -607,6 +596,17 @@ export const speakersData: Speaker[] = [
       'True entrepreneurship flourishes when academic research meets structured mentorship and fearless execution. Every student at TAE has the potential to build world-class solutions.',
     topic: 'Research Incubation & Academic Mentorship',
     tags: ['Institutional Mentor', 'HOD', 'Innovation Patron', 'R&D Incubation'],
+  },
+  {
+    id: 'dr-rupesh-patil',
+    name: 'Principal Dr. Rupesh J Patil',
+    designation: 'Principal & Chief Patron',
+    company: 'Trinity Academy of Engineering, Pune',
+    avatarUrl: '/assets/principle.jpg',
+    quote:
+      'At Trinity Academy of Engineering, we don\'t just educate engineers; we cultivate innovators, job creators, and startup founders who solve real industrial and societal challenges.',
+    topic: 'Institutional Leadership & Innovation Patronage',
+    tags: ['Chief Patron', 'Principal', 'TAE Leadership', 'Academic Mentor'],
   },
   {
     id: 'prof-gulnaz-thakur',
